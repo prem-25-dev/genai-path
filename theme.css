@@ -112,3 +112,7 @@ section{margin-top:22px}
 section>h2{margin-top:0}
 .scroll{overflow-x:auto}
 @media(max-width:560px){.scr .body{font-size:19px}.node{transform:translateX(calc(var(--o)*.5))}.scr .em{font-size:70px}}
+
+/* Phones: long code wraps, and the slide-in never widens the page. */
+.scr{overflow-wrap:anywhere}
+.pl{overflow-x:clip;margin:0 -18px;padding:0 18px}
